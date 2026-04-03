@@ -1,1 +1,3 @@
 Hostname R1
+router bgp 1.1.1.1
+neigh 10.0.0.1

@@ -1,1 +1,2 @@
 Hostname SW2
+VLAN 100
